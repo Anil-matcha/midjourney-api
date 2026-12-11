@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "midjourney-api"
-version = "0.1.0"
-description = "Python SDK for Midjourney V7, V8, and Niji image generation through MuAPI."
+version = "0.2.0"
+description = "Python SDK for Midjourney V7, V8, Niji, imagine, follow-ups, edit and video through MuAPI."
 readme = "README.md"
 requires-python = ">=3.9"
 authors = [{ name = "Anil Matcha" }]
